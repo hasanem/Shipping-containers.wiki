@@ -3,3 +3,8 @@ Our team works so hard to provide inventory near your city so everyone has acces
 All our containers have been inspected by certified personnel at the depot as well as our drivers who inspect the container before pick-up to ensure that the container matches the condition mentioned on Used Conex’s inspection sheet they have on hand. We also back up our customers with our 2-year leak-free warranty and a 6-year structural warranty as well as discounted container relocation services in case they’d need to relocate their container to a new home in the future. 
 [Call us](https://usedconex.com/)
 BUY USED SHIPPING CONTAINERS USA
+
+Get in Touch
+1.800.230.7764
+1.855.524.0888
+info@usedconex.com
